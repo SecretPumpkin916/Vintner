@@ -1,0 +1,14 @@
+[tools]
+rust = "nightly"
+
+[tasks.test]
+description = "Run all Vintner shell tests"
+run = "cargo test"
+
+[tasks.preview]
+description = "Render a scripted desktop session to vintner.ppm"
+run = "cargo run -q"
+
+[tasks.all]
+description = "Test and render the desktop preview"
+run = "cargo test && cargo run -q"

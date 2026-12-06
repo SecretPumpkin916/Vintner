@@ -1,0 +1,12 @@
+[package]
+name = "vintner"
+version = "0.1.0"
+edition = "2021"
+description = "Desktop environment built on the Cider graphics stack"
+
+[dependencies]
+cider = { path = "../Cider" }
+
+[[bin]]
+name = "vintner"
+path = "src/main.rs"
