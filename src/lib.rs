@@ -5,8 +5,13 @@
 //! adds the desktop-level policy: a taskbar, window launching, focus by
 //! click, and a simple application model.  Swap the renderer and the same
 //! desktop runs on a host preview or a real framebuffer.
+//!
+//! `no_std` on purpose: the same shell links into a host preview binary or
+//! into the Malus kernel, where there is no standard library.
 
-use cider::gfx_core::{colour, Desktop as Core, Rect, WinState};
+#![no_std]
+
+use cider::gfx_core::{colour, Desktop as Core, Rect};
 
 pub const WIDTH: usize = 320;
 pub const HEIGHT: usize = 200;
