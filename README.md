@@ -1,5 +1,9 @@
 # Vintner
 
+<p align="center">
+  <img src="assets/vintner.png" alt="Vintner mascot" width="320">
+</p>
+
 **The desktop environment brewed from Cider.**
 
 Vintner is an application built on top of [Cider](../Cider), the graphical
